@@ -2,6 +2,7 @@
   "developerName": "Vicky",
   "email": "devastrastudios7@gmail.com",
   "apps": [
-    { "name": "Monster Chase", "playUrl": "" }
+    { "name": "Monster Chase", "playUrl": "" },
+    { "name": "Ulta Pulta", "playUrl": "" }
   ]
 }
