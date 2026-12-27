@@ -3,6 +3,7 @@
   "email": "devastrastudios7@gmail.com",
   "apps": [
     { "name": "Monster Chase", "playUrl": "" },
-    { "name": "Ulta Pulta", "playUrl": "" }
+    { "name": "Ulta Pulta", "playUrl": "" },
+        { "name": "Scale Rush", "playUrl": "" }
   ]
 }
